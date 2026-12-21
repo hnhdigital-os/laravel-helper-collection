@@ -1,7 +1,13 @@
 {
     "name": "hnhdigital-os/laravel-helper-collection",
     "description": "Provides various classes of useful functionality.",
-    "keywords": ["laravel","helper","aws","human readable file size","timezone"],
+    "keywords": [
+        "laravel",
+        "helper",
+        "aws",
+        "human readable file size",
+        "timezone"
+    ],
     "license": "MIT",
     "authors": [
         {
@@ -11,10 +17,10 @@
     ],
     "require": {
         "php": "^8.0",
-        "laravel/framework": "^9.21|^10.0"
+        "laravel/framework": "^9.21|^10.0|^11.0|^12.0|^13.0"
     },
     "require-dev": {
-        "orchestra/testbench": "^7.0|^8.0",
+        "orchestra/testbench": "^7.0|^8.0|^9.0|^10.0|^11.0",
         "phpunit/phpunit": "^9.3"
     },
     "autoload": {
@@ -39,5 +45,5 @@
         "sort-packages": true
     },
     "prefer-stable": true,
-    "minimum-stability" : "stable"
+    "minimum-stability": "stable"
 }
